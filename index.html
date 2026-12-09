@@ -488,15 +488,15 @@
   // ==========================================
   // СУПАБЕЙС И АВТОРИЗАЦИЯ
   // ==========================================
-  const SUPABASE_URL = 'https://znwjklqzqlqarhdgcpzi.supabase.co'
-  const SUPABASE_ANON_KEY = 'sb_publishable_99NHPmKBdZTg6j4IFGLJPQ_MOF1YGHZ'
+  const SUPABASE_URL = 'https://znwjklqzqlqarhdgcpzi.supabase.co'; 
+  const SUPABASE_ANON_KEY = 'sb_publishable_99NHPmKBdZTg6j4IFGLJPQ_MOF1YGHZ'; // ВСТАВЬ СВОЙ НОВЫЙ КЛЮЧ, ЕСЛИ МЕНЯЛ!
   
   let supabaseClient = null;
   let gameChannel = null;
   let chatChannel = null;
 
   if (SUPABASE_URL !== 'https://znwjklqzqlqarhdgcpzi.supabase.co' && window.supabase) {
-    supabaseClient = window.supabase.createClient(https://znwjklqzqlqarhdgcpzi.supabase.co, sb_publishable_99NHPmKBdZTg6j4IFGLJPQ_MOF1YGHZ);
+    supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
   }
 
   function simpleHash(str) {
@@ -576,7 +576,7 @@
   // Инициализируем Supabase для игры (повторно, для каналов)
   const SUPABASE_URL = 'https://znwjklqzqlqarhdgcpzi.supabase.co'; 
   const SUPABASE_ANON_KEY = 'sb_publishable_99NHPmKBdZTg6j4IFGLJPQ_MOF1YGHZ'; 
-  if (SUPABASE_URL !== 'ТВОЙ_SUPABASE_URL' && window.supabase) {
+  if (SUPABASE_URL !== 'https://znwjklqzqlqarhdgcpzi.supabase.co' && window.supabase) {
     supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
     try {
       window.gameChannel = supabaseClient.channel('frogdrop_live', { config: { broadcast: { self: false } } });
